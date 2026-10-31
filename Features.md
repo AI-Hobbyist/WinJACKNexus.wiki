@@ -9,7 +9,7 @@
 | [数字调音台](Mixer) / [Classic Mixer](Classic-Mixer) | 数字调音台，以及 8/16/24 通道 Classic Mixer |
 | [Native Fx](Native-Fx) | Gate、31 段图示 EQ、De-Esser、Compressor、Limiter、Delay、参数 EQ、Reverb |
 | [电平桥](Meterbridge) | 多通道电平显示、历史曲线与 CSV 记录 |
-| VST 宿主 | VST3；本地配置也支持 VST2 |
+| [VST 宿主](VST-Host) | VST3；本地配置也支持 VST2 |
 | [MIDI Tools](MIDI-Tools) | 通道拆分、16×16 矩阵、SF2/SFZ 音源加载 |
 | [Control Deck](Control-Deck) | 信号开关、音效按钮、单声道峰值表、多声道增益旋钮 |
 
