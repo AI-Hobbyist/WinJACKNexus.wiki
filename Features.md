@@ -6,7 +6,7 @@
 | --- | --- |
 | [接线盘](Patchbay) | 可视化音频/MIDI 连线、工程保存与恢复、子图 |
 | [设备节点](Device-Nodes) | WASAPI 输入/输出、系统 MIDI 输入/输出 |
-| [数字调音台](Mixer) / Classic Mixer | 数字调音台，以及 8/16/24 通道 Classic Mixer |
+| [数字调音台](Mixer) / [Classic Mixer](Classic-Mixer) | 数字调音台，以及 8/16/24 通道 Classic Mixer |
 | Native Fx | Gate、31 段图示 EQ、De-Esser、Compressor、Limiter、Delay、参数 EQ、Reverb |
 | 电平桥 | 多通道电平显示、历史曲线与 CSV 记录 |
 | VST 宿主 | VST3；本地配置也支持 VST2 |
