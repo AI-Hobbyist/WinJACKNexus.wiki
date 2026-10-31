@@ -58,6 +58,13 @@
 
 见 [制作主题包](Theme-Authoring)。
 
+## 常见问题
+
+- **改了 Dev 主题的 CSS 没有生效？** 在主题菜单里选择「刷新当前 Dev 主题」；如果选中的是 `.wjnskin` 包，需要重新构建并导入。
+- **导入主题包失败？** 在「主题与诊断」页查看诊断；常见原因是 `meta.json` 字段、CSS 规则或资源路径不符合契约。
+- **主题能替换默认主题吗？** 不能；默认主题由 `wjn_default_theme.dll` 提供。
+- **为什么调了主题，某条通道的颜色没变？** 通道自定义颜色属于通道数据，不是主题 Token。
+
 ## 参考
 
 - [主题自定义（主仓库）](https://github.com/AI-Hobbyist/WinJACKNexus/blob/main/Docs/Theme-Customization.md)
