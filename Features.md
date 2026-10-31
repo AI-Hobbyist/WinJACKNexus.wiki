@@ -12,3 +12,4 @@
 | [VST 宿主](VST-Host) | VST3；本地配置也支持 VST2 |
 | [MIDI Tools](MIDI-Tools) | 通道拆分、16×16 矩阵、SF2/SFZ 音源加载 |
 | [Control Deck](Control-Deck) | 信号开关、音效按钮、单声道峰值表、多声道增益旋钮 |
+| [主题与语言](Themes) | 主题 Token、自定义主题；简体中文、日语、英语、韩语 |

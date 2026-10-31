@@ -13,6 +13,8 @@
   - [VST 宿主](VST-Host)
   - [MIDI Tools](MIDI-Tools)
   - [Control Deck](Control-Deck)
+  - [主题与自定义](Themes)
+  - [制作主题包](Theme-Authoring)
   - [术语表](Glossary)
 - [常见问题](FAQ)
 - [开发](Development)
