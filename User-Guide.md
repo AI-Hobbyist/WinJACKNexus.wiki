@@ -18,7 +18,7 @@
 | [设备节点](Device-Nodes) | WASAPI 与系统 MIDI 输入输出 |
 | [数字调音台](Mixer) | 通道、AUX、Sub Mix、监听与 FX 链 |
 | [Classic Mixer](Classic-Mixer) | 8/16/24 通道经典调音台 |
-| Native Fx（待补充） | Gate、EQ、压缩、混响等内置效果 |
+| [Native Fx](Native-Fx) | Gate、EQ、压缩、混响等内置效果 |
 | 电平桥（待补充） | 电平/响度测量、历史曲线与 CSV |
 | VST 宿主（待补充） | VST3/VST2 插件加载与编辑器 |
 | MIDI Tools（待补充） | 通道拆分、16×16 矩阵、SF2/SFZ |
