@@ -72,7 +72,7 @@ Virtual Audio Cable 会创建若干条虚拟音频线。每条线有一个播放
 
 ## 没有整合包时
 
-当前可从主仓库获取分开发布的完整包，按 README 的「下载与运行」操作：先安装 `prerequisites/` 中的 JACK2 与 Microsoft Visual C++ 运行库，再运行 `WinJACKNexus.exe`。
+整合包发布前，按主仓库 README 的「下载与运行」获取并安装完整包：先安装 `prerequisites/` 中的 JACK2 与 Microsoft Visual C++ 运行库，再运行 `WinJACKNexus.exe`。
 
 如果启动时提示缺少 `VCRUNTIME140.dll`、`MSVCP140.dll` 等文件，请安装 Microsoft Visual C++ 2015–2022 运行库（x64 和 x86 都要装）。
 
