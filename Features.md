@@ -11,7 +11,7 @@
 | [电平桥](Meterbridge) | 多通道电平显示、历史曲线与 CSV 记录 |
 | VST 宿主 | VST3；本地配置也支持 VST2 |
 | [MIDI Tools](MIDI-Tools) | 通道拆分、16×16 矩阵、SF2/SFZ 音源加载 |
-| Control Deck | 信号开关、音效按钮、单声道峰值表、多声道增益旋钮 |
+| [Control Deck](Control-Deck) | 信号开关、音效按钮、单声道峰值表、多声道增益旋钮 |
 
 ## 待补充
 
