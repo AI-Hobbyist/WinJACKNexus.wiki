@@ -4,8 +4,18 @@
 - [安装与首次启动](Getting-Started)
 - [功能概览](Features)
 - [使用指南](User-Guide)
-- [开发](Development)
+  - [接线盘](Patchbay)
+  - [设备节点](Device-Nodes)
+  - [数字调音台](Mixer)
+  - [Classic Mixer](Classic-Mixer)
+  - [Native Fx](Native-Fx)
+  - [电平桥](Meterbridge)
+  - [VST 宿主](VST-Host)
+  - [MIDI Tools](MIDI-Tools)
+  - [Control Deck](Control-Deck)
+  - [术语表](Glossary)
 - [常见问题](FAQ)
+- [开发](Development)
 
 ---
 

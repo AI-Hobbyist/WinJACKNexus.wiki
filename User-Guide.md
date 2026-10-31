@@ -23,3 +23,4 @@
 | [VST 宿主](VST-Host) | VST3/VST2 插件加载与编辑器 |
 | [MIDI Tools](MIDI-Tools) | 通道拆分、16×16 矩阵、SF2/SFZ |
 | [Control Deck](Control-Deck) | 信号开关、音效、峰值表、增益旋钮 |
+| [术语表](Glossary) | 节点、端口、AUX、SEL 等常用名词 |
