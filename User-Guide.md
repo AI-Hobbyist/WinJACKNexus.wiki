@@ -15,7 +15,7 @@
 | 模块 | 用途 |
 | --- | --- |
 | [接线盘](Patchbay) | 节点、端口、连线、子图与工程 |
-| 设备节点（待补充） | WASAPI 与系统 MIDI 输入输出 |
+| [设备节点](Device-Nodes) | WASAPI 与系统 MIDI 输入输出 |
 | 数字调音台（待补充） | 通道、AUX、Sub Mix、监听与 FX 链 |
 | Classic Mixer（待补充） | 8/16/24 通道经典调音台 |
 | Native Fx（待补充） | Gate、EQ、压缩、混响等内置效果 |
