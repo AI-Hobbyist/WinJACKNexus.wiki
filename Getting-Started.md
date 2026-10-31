@@ -1,24 +1,60 @@
-# 快速开始
+# 安装与首次启动
 
-本页汇总首次运行所需的步骤。完整的下载与发布说明见主仓库 README 的「下载与运行」。
+> **说明：** 包含 JACK、Virtual Audio Cable 和 WinJACKNexus 的整合包正在准备中。发布前请按主仓库 README 的「下载与运行」安装；整合包发布后，按下面的三步流程操作。
 
 ## 系统要求
 
 - Windows x64
-- JACK2
-- Microsoft Visual C++ 运行库
+- JACK2（整合包的第 1 步）
+- Microsoft Visual C++ 运行库（系统未安装时需要）
+- Virtual Audio Cable（需要虚拟音频线时安装，整合包的第 2 步）
 
-## 下载与安装
+## 整合包内容
 
-1. 按主仓库 README 的说明获取完整包，或通过 GitHub Actions 手动构建 Release。
-2. 解压时保留目录结构。
-3. 先安装 `prerequisites/` 中的运行依赖。
+整合包内按安装顺序提供三个文件：
 
-> 增量覆盖包需要已有的匹配版本，不是完整包。替换 DLL 前请关闭应用。
+| 顺序 | 文件 | 作用 |
+| --- | --- | --- |
+| 1 | `1_安装JACK.exe` | 安装 JACK2 音频服务器 |
+| 2 | `2_安装VAC.exe` | 安装 Virtual Audio Cable 虚拟音频线 |
+| 3 | `3_解压WinJACKNexus.7z` | 解压 WinJACKNexus 程序本体 |
 
-## 首次启动与 JACK 服务器
+请按 1 → 2 → 3 的顺序执行。安装驱动和音频服务通常需要管理员权限，按 Windows 的提示允许即可。
+
+## 步骤 1：安装 JACK
+
+JACK 是一个音频服务器，负责在音频应用与声卡驱动之间传递音频和 MIDI。WinJACKNexus 作为 JACK 客户端运行，所以要先安装服务器。
+
+1. 运行 `1_安装JACK.exe`，按向导完成安装。
+2. WinJACKNexus 默认在 `C:\Program Files\JACK2` 查找 `jackd.exe`。如果安装到其他位置，启动应用后要在「JACK 服务器设置」中把目录改为 `jackd.exe` 所在的文件夹。
+3. 安装完成后不必手动启动 jackd；WinJACKNexus 启动时会检查 JACK 服务器，并按设置启动或提示你启动。
+
+更多信息：[JACK 官网](https://jackaudio.org/) · [在 Windows 上使用 JACK](https://jackaudio.org/faq/jack_on_windows.html)。
+
+## 步骤 2：安装 Virtual Audio Cable
+
+Virtual Audio Cable 会创建若干条虚拟音频线。每条线有一个播放端点和一个录音端点：应用把声音送到播放端后，驱动会把这段音频转发到同一线缆的录音端，另一个应用就能录制或处理它。这样不需要物理回环线，也能把其他应用的声音接入或引出处理链。
+
+1. 运行 `2_安装VAC.exe`，按向导完成安装。
+2. 如果安装程序提示重启，请先重启再继续。
+3. 安装后可以在系统音频设备中看到 VAC 的虚拟播放/录音端点。
+
+> VAC 只负责传递声音，不会自己产生声音；要听到声音仍需要连接真实的播放设备。Virtual Audio Cable 是第三方软件，授权与使用条件以其自身许可为准。
+
+更多信息：[VAC 官网](https://vac.muzychenko.net/en/) · [工作原理](https://vac.muzychenko.net/en/manual/principles.htm)。
+
+## 步骤 3：解压 WinJACKNexus
+
+1. 用 7-Zip 或支持 7z 的解压工具打开 `3_解压WinJACKNexus.7z`。
+2. 解压到你有写入权限的目录，例如 `D:\Apps\WinJACKNexus`。
+3. 保留解压出来的全部子目录，不要只复制 `WinJACKNexus.exe`。
+4. 运行 `WinJACKNexus.exe`。
+
+## 首次启动
 
 启动时会先确认 JACK 服务器是否可用。没有可用服务器时，若启用了「JACK 服务器设置」中的自动启动，会先用该设置尝试启动；仍未就绪就显示模态的「JACK 服务器设置」窗口，服务器就绪后该窗口自动关闭并继续启动。直接关闭这个窗口会退出应用。
+
+在「JACK 服务器设置」中确认 Jackd 目录、驱动、设备和采样率，然后点「启动 JACK」。初次安装可以先按默认值启动，确认服务器能够就绪，再调整采样率和缓冲。
 
 ## 进程优先级
 
@@ -28,7 +64,20 @@
 - 此后启动的子进程（jackd、VST 宿主进程和 VST 扫描器）沿用该设置；已经在运行的子进程保持原有优先级。
 - 实时优先级可能影响整个系统的响应，并且需要额外的 Windows 权限；Windows 拒绝时会恢复原值并提示失败。
 
+## 检查安装
+
+- 应用能启动，并在需要时弹出「JACK 服务器设置」。
+- 接线盘可以打开，能看到并添加设备、调音台等节点。
+- 需要时能在系统音频设备中看到 Virtual Audio Cable 的虚拟播放/录音设备。
+
+## 没有整合包时
+
+当前可从主仓库获取分开发布的完整包，按 README 的「下载与运行」操作：先安装 `prerequisites/` 中的 JACK2 与 Microsoft Visual C++ 运行库，再运行 `WinJACKNexus.exe`。
+
+如果启动时提示缺少 `VCRUNTIME140.dll`、`MSVCP140.dll` 等文件，请安装 Microsoft Visual C++ 2015–2022 运行库（x64 和 x86 都要装）。
+
 ## 下一步
 
 - [功能概览](Features)
 - [使用指南](User-Guide)
+- [常见问题](FAQ)

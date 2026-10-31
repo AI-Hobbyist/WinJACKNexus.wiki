@@ -2,15 +2,29 @@
 
 WinJACKNexus 是面向 Windows x64 的模块化音频与 MIDI 路由工具：在图形化接线盘中连接 JACK 端口，把设备、调音台、原生效果、VST 宿主和子图组合成自己的处理链。
 
-## 从这里开始
+## 安装（三步）
+
+整合包按编号顺序提供三个文件：
+
+| 顺序 | 文件 | 作用 |
+| --- | --- | --- |
+| 1 | `1_安装JACK.exe` | JACK2 音频服务器 |
+| 2 | `2_安装VAC.exe` | Virtual Audio Cable 虚拟音频线 |
+| 3 | `3_解压WinJACKNexus.7z` | WinJACKNexus 程序本体 |
+
+按 1 → 2 → 3 执行，详细步骤见 [安装与首次启动](Getting-Started)。
+
+> 整合包仍在准备中。发布前请按主仓库 README 的「下载与运行」安装。
+
+## 页面
 
 | 页面 | 内容 |
 | --- | --- |
-| [快速开始](Getting-Started) | 系统要求、安装、首次启动与 JACK 服务器设置 |
+| [安装与首次启动](Getting-Started) | 整合包三步安装、JACK 服务器设置与首次启动 |
 | [功能概览](Features) | 当前提供的模块 |
 | [使用指南](User-Guide) | 调音台窗口、接线盘等日常操作 |
 | [开发](Development) | 构建入口、接口文档与约定 |
-| [常见问题](FAQ) | 启动、进程优先级与窗口行为 |
+| [常见问题](FAQ) | 安装、启动、进程优先级与窗口行为 |
 
 ## 项目状态
 
@@ -22,4 +36,4 @@ WinJACKNexus 是面向 Windows x64 的模块化音频与 MIDI 路由工具：在
 - [问题反馈](https://github.com/AI-Hobbyist/WinJACKNexus/issues)
 - README：[简体中文](https://github.com/AI-Hobbyist/WinJACKNexus/blob/main/README.md) · [English](https://github.com/AI-Hobbyist/WinJACKNexus/blob/main/README.en.md) · [日本語](https://github.com/AI-Hobbyist/WinJACKNexus/blob/main/README.ja.md) · [한국어](https://github.com/AI-Hobbyist/WinJACKNexus/blob/main/README.ko.md)
 
-> 本 Wiki 目前只提供简体中文骨架，其他语言版本待补充。
+> 本 Wiki 目前只提供简体中文，其他语言版本待补充。
