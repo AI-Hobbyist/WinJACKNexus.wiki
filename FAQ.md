@@ -1,5 +1,9 @@
 # 常见问题
 
+## 从哪里下载整合包？
+
+从 [GitHub Releases](https://github.com/AI-Hobbyist/WinJACKNexus/releases) 下载 `WJN_Release.7z`，解压后按 `1_安装JACK.exe`、`2_安装VAC.exe`、`3_解压WinJACKNexus.7z` 的顺序安装。
+
 ## 整合包里的三个文件要按顺序安装吗？
 
 要。先装 JACK（音频服务器），再装 Virtual Audio Cable（虚拟音频线），最后解压并运行 WinJACKNexus。文件编号就是推荐顺序。

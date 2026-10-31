@@ -14,7 +14,7 @@ WinJACKNexus 是面向 Windows x64 的模块化音频与 MIDI 路由工具：在
 
 按 1 → 2 → 3 执行，详细步骤见 [安装与首次启动](Getting-Started)。
 
-> 整合包仍在准备中。发布前请按主仓库 README 的「下载与运行」安装。
+> 从 [GitHub Releases](https://github.com/AI-Hobbyist/WinJACKNexus/releases) 下载 `WJN_Release.7z`，解压后按 1 → 2 → 3 执行。
 
 ## 页面
 

@@ -1,6 +1,10 @@
 # 安装与首次启动
 
-> **说明：** 包含 JACK、Virtual Audio Cable 和 WinJACKNexus 的整合包正在准备中。发布前请按主仓库 README 的「下载与运行」安装；整合包发布后，按下面的三步流程操作。
+> **说明：** 包含 JACK、Virtual Audio Cable 和 WinJACKNexus 的整合包已在 [GitHub Releases](https://github.com/AI-Hobbyist/WinJACKNexus/releases) 发布。下载 `WJN_Release.7z` 并解压后，按下面的三步流程操作。
+
+## 下载
+
+从 [GitHub Releases](https://github.com/AI-Hobbyist/WinJACKNexus/releases) 下载当前版本的 `WJN_Release.7z`，解压后得到按编号命名的安装文件。
 
 ## 系统要求
 
@@ -72,9 +76,9 @@ Virtual Audio Cable 会创建若干条虚拟音频线。每条线有一个播放
 - 接线盘可以打开，能看到并添加设备、调音台等节点。
 - 需要时能在系统音频设备中看到 Virtual Audio Cable 的虚拟播放/录音设备。
 
-## 没有整合包时
+## 其他安装方式
 
-整合包发布前，按主仓库 README 的「下载与运行」获取并安装完整包：先安装 `prerequisites/` 中的 JACK2 与 Microsoft Visual C++ 运行库，再运行 `WinJACKNexus.exe`。
+如果使用单独发布的完整包，按主仓库 README 的「下载与运行」操作：先安装 `prerequisites/` 中的 JACK2 与 Microsoft Visual C++ 运行库，再运行 `WinJACKNexus.exe`。整合包已经包含 JACK 和 VAC，优先使用整合包。
 
 如果启动时提示缺少 `VCRUNTIME140.dll`、`MSVCP140.dll` 等文件，请安装 Microsoft Visual C++ 2015–2022 运行库（x64 和 x86 都要装）。
 
