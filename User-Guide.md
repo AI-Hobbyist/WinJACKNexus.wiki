@@ -21,5 +21,5 @@
 | [Native Fx](Native-Fx) | Gate、EQ、压缩、混响等内置效果 |
 | [电平桥](Meterbridge) | 电平/响度测量、历史曲线与 CSV |
 | VST 宿主（待补充） | VST3/VST2 插件加载与编辑器 |
-| MIDI Tools（待补充） | 通道拆分、16×16 矩阵、SF2/SFZ |
+| [MIDI Tools](MIDI-Tools) | 通道拆分、16×16 矩阵、SF2/SFZ |
 | Control Deck（待补充） | 信号开关、音效、峰值表、增益旋钮 |
