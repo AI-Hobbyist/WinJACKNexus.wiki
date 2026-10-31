@@ -13,6 +13,10 @@
 - **JACK** 是音频服务器，负责在音频应用与声卡驱动之间传递音频和 MIDI。WinJACKNexus 作为 JACK 客户端运行。
 - **Virtual Audio Cable** 创建虚拟音频线，每条线有播放和录音两个端点：应用把声音送到播放端，驱动转发到录音端，另一个应用就能接收。
 
+## VAC 的同一条线能同时给 WASAPI 输入和输出用吗？
+
+不能。VAC 同一条线的播放端点和录音端点内部连通，同时接输入和输出会形成自环。系统播放使用 `Line 1` 时，录制应选择 `Line 2`，后续依次类推。
+
 ## 启动时提示找不到 jackd.exe 怎么办？
 
 打开「JACK 服务器设置」，点「浏览」把 Jackd 目录指向 `jackd.exe` 所在的文件夹。WinJACKNexus 默认到 `C:\Program Files\JACK2` 查找。

@@ -41,6 +41,8 @@ Virtual Audio Cable 会创建若干条虚拟音频线。每条线有一个播放
 
 > VAC 只负责传递声音，不会自己产生声音；要听到声音仍需要连接真实的播放设备。Virtual Audio Cable 是第三方软件，授权与使用条件以其自身许可为准。
 
+安装后可以在接线盘的 WASAPI 输入/输出节点中选择 VAC 的虚拟线。同一条线的播放端点和录音端点内部连通，因此同一条线只能用于录制或播放其中之一，选择方法见 [设备节点](Device-Nodes)。
+
 更多信息：[VAC 官网](https://vac.muzychenko.net/en/) · [工作原理](https://vac.muzychenko.net/en/manual/principles.htm)。
 
 ## 步骤 3：解压 WinJACKNexus
