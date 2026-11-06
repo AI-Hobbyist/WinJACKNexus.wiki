@@ -22,6 +22,7 @@ WinJACKNexus 是面向 Windows x64 的模块化音频与 MIDI 路由工具：在
 | --- | --- |
 | [安装与首次启动](Getting-Started) | 整合包三步安装、JACK 服务器设置与首次启动 |
 | [功能概览](Features) | 当前提供的模块 |
+| [广播与远程音频](Broadcast-System) | 多流发送、独立服务端、JSON配置、可选TLS与NGINX |
 | [使用指南](User-Guide) | 各模块的入口、操作步骤与第一个信号链 |
 | [术语表](Glossary) | 节点、端口、AUX、SEL 等常用名词 |
 | [主题与自定义](Themes) | 切换主题、调整颜色/字体/背景、导出主题包 |
