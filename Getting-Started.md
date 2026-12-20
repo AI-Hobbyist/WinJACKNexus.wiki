@@ -2,7 +2,9 @@
 
 ## 下载
 
-从 [GitHub Releases](https://github.com/AI-Hobbyist/WinJACKNexus/releases) 下载 `WJN_Release.7z`，解压后得到按编号命名的安装文件。以下步骤适用于 [1.0.1 整合包](https://github.com/AI-Hobbyist/WinJACKNexus/releases/tag/1.0.1)。机架、分线器、广播和扩展分析功能在该版本之后加入，详见[功能概览](Features)。
+从 [WinJACKNexus 1.1](https://github.com/AI-Hobbyist/WinJACKNexus/releases/tag/1.1) 下载 `WJN_Release.7z`。解压后按编号安装。需要核对下载文件时，可同时下载 `WJN_Release.7z.sha256`，在 PowerShell 中运行 `Get-FileHash .\WJN_Release.7z -Algorithm SHA256`，比对两者的哈希值。
+
+从 1.0.1 升级时，请先备份工程、设置和个人主题。待音频工作结束后退出旧版，将新版解压到独立目录。若打开旧工程时出现「接线已自动转换」，请先查看转换清单，确认分支与声道顺序，再选择「另存为副本」。详见[机架与分线器](Rack-View)。
 
 ## 系统要求
 
@@ -52,7 +54,8 @@ Virtual Audio Cable 会创建若干条虚拟音频线。每条线有一个播放
 1. 用 7-Zip 或支持 7z 的解压工具打开 `3_解压WinJACKNexus.7z`。
 2. 解压到你有写入权限的目录，例如 `D:\Apps\WinJACKNexus`。
 3. 保留解压出来的全部子目录，不要只复制 `WinJACKNexus.exe`。
-4. 运行 `WinJACKNexus.exe`。
+4. 如系统缺少 Microsoft Visual C++ 运行库，安装 `prerequisites/` 下的 `vc_redist.x64.exe` 和 `vc_redist.x86.exe`。32 位插件进程和扫描助手使用 x86 运行库。
+5. 运行 `WinJACKNexus.exe`。
 
 ## 首次启动
 

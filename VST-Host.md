@@ -54,4 +54,4 @@ VST 宿主在主图使用 JACK 端口，在子图使用虚拟端口。每个节�
 - 一个节点只加载一个插件；多插件链请用子图组合。
 - 端口名不能自定义，只能切换显示方式。
 - 32 位插件不会枚举 VST3 或 VST2 Shell 内部的 class。
-- VST2 需要本地构建时准备 SDK；发布包默认只启用 VST3。
+- [1.1 整合包](https://github.com/AI-Hobbyist/WinJACKNexus/releases/tag/1.1)同时启用 VST2 与 VST3。Actions 的 `WinJACKNexus-Release-x64-VST3` 产物只启用 VST3。自行构建 VST2 支持时需另备 SDK。

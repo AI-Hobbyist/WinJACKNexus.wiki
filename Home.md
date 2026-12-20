@@ -1,6 +1,6 @@
 # WinJACKNexus Wiki
 
-WinJACKNexus 在 Windows x64 上通过 JACK 连接音频和 MIDI 设备。用接线盘搭建处理链，把常用设备收进机架，再从控制面板调节增益、切换信号和观察电平。
+WinJACKNexus 是 Windows x64 上的实时音频处理与 MIDI 路由工具，可用作直播机架。用接线盘连接 JACK 端口，把常用设备收进机架，再从控制面板调节增益、切换信号和观察电平。
 
 ## 第一次使用
 
@@ -8,7 +8,7 @@ WinJACKNexus 在 Windows x64 上通过 JACK 连接音频和 MIDI 设备。用接
 2. 打开[接线盘](Patchbay)，按[使用指南](User-Guide)把录音设备接到电平探针，确认有信号后保存工程。
 3. 需要进一步处理声音时，添加[调音台](Mixer)、[原生效果](Native-Fx)或 [VST 插件](VST-Host)。
 
-> **版本说明**　本 Wiki 同时介绍发行版和 [main 分支](https://github.com/AI-Hobbyist/WinJACKNexus/blob/main/README.md)的功能。1.0.1 已有子图和基础控制面板。机架视图、分线器、广播、多声道峰值表、分析表盘和响度表组在 1.0.1 之后加入。
+> **[1.1 发行说明](https://github.com/AI-Hobbyist/WinJACKNexus/releases/tag/1.1)**　1.1 整合包包含机架视图、分线器、广播推流节点、多声道峰值表、分析表盘和响度表组。从 1.0.1 升级时请先备份工程，查看[接线转换说明](Rack-View)，确认后另存副本。
 
 ## 按任务查找
 
