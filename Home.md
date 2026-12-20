@@ -1,37 +1,28 @@
 # WinJACKNexus Wiki
 
-WinJACKNexus 是面向 Windows x64 的模块化音频与 MIDI 路由工具：在图形化接线盘中连接 JACK 端口，把设备、调音台、原生效果、VST 宿主和子图组合成自己的处理链。
+WinJACKNexus 在 Windows x64 上通过 JACK 连接音频和 MIDI 设备。用接线盘搭建处理链，把常用设备收进机架，再从控制面板调节增益、切换信号和观察电平。
 
-## 安装（三步）
+## 第一次使用
 
-整合包按编号顺序提供三个文件：
+1. 从 [GitHub Releases](https://github.com/AI-Hobbyist/WinJACKNexus/releases) 下载 `WJN_Release.7z`。按[安装与首次启动](Getting-Started)配置 JACK，需要虚拟音频线时再安装 VAC。
+2. 打开[接线盘](Patchbay)，按[使用指南](User-Guide)把录音设备接到电平探针，确认有信号后保存工程。
+3. 需要进一步处理声音时，添加[调音台](Mixer)、[原生效果](Native-Fx)或 [VST 插件](VST-Host)。
 
-| 顺序 | 文件 | 作用 |
-| --- | --- | --- |
-| 1 | `1_安装JACK.exe` | JACK2 音频服务器 |
-| 2 | `2_安装VAC.exe` | Virtual Audio Cable 虚拟音频线 |
-| 3 | `3_解压WinJACKNexus.7z` | WinJACKNexus 程序本体 |
+> **版本说明**　本 Wiki 同时介绍发行版和 [main 分支](https://github.com/AI-Hobbyist/WinJACKNexus/blob/main/README.md)的功能。1.0.1 已有子图和基础控制面板。机架视图、分线器、广播、多声道峰值表、分析表盘和响度表组在 1.0.1 之后加入。
 
-按 1 → 2 → 3 执行，详细步骤见 [安装与首次启动](Getting-Started)。
-
-> 从 [GitHub Releases](https://github.com/AI-Hobbyist/WinJACKNexus/releases) 下载 `WJN_Release.7z`，解压后按 1 → 2 → 3 执行。
-
-## 页面
+## 按任务查找
 
 | 页面 | 内容 |
 | --- | --- |
-| [安装与首次启动](Getting-Started) | 整合包三步安装、JACK 服务器设置与首次启动 |
-| [功能概览](Features) | 当前提供的模块 |
-| [广播与远程音频](Broadcast-System) | 多流发送、独立服务端、JSON配置、可选TLS与NGINX |
-| [使用指南](User-Guide) | 各模块的入口、操作步骤与第一个信号链 |
+| [功能概览](Features) · [使用指南](User-Guide) | 选择模块，搭建第一条音频链路 |
+| [接线盘](Patchbay) · [设备节点](Device-Nodes) | 添加音频和 MIDI 设备，连线、定位、恢复离线设备 |
+| [机架与分线器](Rack-View) | 在前后面板操作设备，分配或汇合信号，转换旧工程，复用 `.wjnrack` |
+| [Control Deck](Control-Deck) · [电平表桥](Meterbridge) | 布置置顶控件，观察波形、频谱和响度，记录 CSV |
+| [广播与远程音频](Broadcast-System) | 配置独立服务端，推送多条流，复制 WAV 或 Opus 收听地址 |
 | [术语表](Glossary) | 节点、端口、AUX、SEL 等常用名词 |
 | [主题与自定义](Themes) | 切换主题、调整颜色/字体/背景、导出主题包 |
 | [开发](Development) | 构建入口、接口文档与约定 |
-| [常见问题](FAQ) | 安装、启动、进程优先级与窗口行为 |
-
-## 项目状态
-
-项目仍在持续开发。已经实现的功能以主仓库 README 和各计划书为准；规划中的功能不会因为出现在 Wiki 里就被视为可用。
+| [常见问题](FAQ) | 安装、启动、快捷栏、插孔占用和旧工程迁移 |
 
 ## 相关链接
 

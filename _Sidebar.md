@@ -5,6 +5,7 @@
 - [功能概览](Features)
 - [使用指南](User-Guide)
   - [接线盘](Patchbay)
+  - [机架与分线器](Rack-View)
   - [设备节点](Device-Nodes)
   - [数字调音台](Mixer)
   - [Classic Mixer](Classic-Mixer)

@@ -1,10 +1,8 @@
 # 安装与首次启动
 
-> **说明：** 包含 JACK、Virtual Audio Cable 和 WinJACKNexus 的整合包已在 [GitHub Releases](https://github.com/AI-Hobbyist/WinJACKNexus/releases) 发布。下载 `WJN_Release.7z` 并解压后，按下面的三步流程操作。
-
 ## 下载
 
-从 [GitHub Releases](https://github.com/AI-Hobbyist/WinJACKNexus/releases) 下载当前版本的 `WJN_Release.7z`，解压后得到按编号命名的安装文件。
+从 [GitHub Releases](https://github.com/AI-Hobbyist/WinJACKNexus/releases) 下载 `WJN_Release.7z`，解压后得到按编号命名的安装文件。以下步骤适用于 [1.0.1 整合包](https://github.com/AI-Hobbyist/WinJACKNexus/releases/tag/1.0.1)。机架、分线器、广播和扩展分析功能在该版本之后加入，详见[功能概览](Features)。
 
 ## 系统要求
 
@@ -23,7 +21,7 @@
 | 2 | `2_安装VAC.exe` | 安装 Virtual Audio Cable 虚拟音频线 |
 | 3 | `3_解压WinJACKNexus.7z` | 解压 WinJACKNexus 程序本体 |
 
-请按 1 → 2 → 3 的顺序执行。安装驱动和音频服务通常需要管理员权限，按 Windows 的提示允许即可。
+按编号顺序操作。只连接现有音频设备时，可以从第 1 步直接跳到第 3 步。安装驱动和音频服务通常需要管理员权限。
 
 ## 步骤 1：安装 JACK
 
@@ -35,7 +33,7 @@ JACK 是一个音频服务器，负责在音频应用与声卡驱动之间传递
 
 更多信息：[JACK 官网](https://jackaudio.org/) · [在 Windows 上使用 JACK](https://jackaudio.org/faq/jack_on_windows.html)。
 
-## 步骤 2：安装 Virtual Audio Cable
+## 步骤 2：按需安装 Virtual Audio Cable
 
 Virtual Audio Cable 会创建若干条虚拟音频线。每条线有一个播放端点和一个录音端点：应用把声音送到播放端后，驱动会把这段音频转发到同一线缆的录音端，另一个应用就能录制或处理它。这样不需要物理回环线，也能把其他应用的声音接入或引出处理链。
 
@@ -78,7 +76,9 @@ Virtual Audio Cable 会创建若干条虚拟音频线。每条线有一个播放
 
 ## 其他安装方式
 
-如果使用单独发布的完整包，按主仓库 README 的「下载与运行」操作：先安装 `prerequisites/` 中的 JACK2 与 Microsoft Visual C++ 运行库，再运行 `WinJACKNexus.exe`。整合包已经包含 JACK 和 VAC，优先使用整合包。
+如果下载的是 Actions 构建的完整包，请先安装 `prerequisites/` 中的 JACK2 与 Microsoft Visual C++ 运行库，再运行 `WinJACKNexus.exe`。要定位构建工作流和产物，见[主仓库 README](https://github.com/AI-Hobbyist/WinJACKNexus/blob/main/README.md)。
+
+增量覆盖包只包含变更文件，需要匹配的完整安装。先备份工程和待替换文件，正常退出应用后按相对路径覆盖。首次用支持机架的版本打开旧工程时，请先阅读[旧工程迁移说明](Rack-View)。
 
 如果启动时提示缺少 `VCRUNTIME140.dll`、`MSVCP140.dll` 等文件，请安装 Microsoft Visual C++ 2015–2022 运行库（x64 和 x86 都要装）。
 

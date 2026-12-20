@@ -46,6 +46,8 @@ Digital Mixer 是单实例混音节点，在接线盘内处理多路输入、AUX
 - 分声道发送可切换 Link / Split：Link 时推子按相同 dB 增量调整整组，Split 只改当前声道。
 - 每个源通道独立保存发送设置；发往自身的 AUX 会自动禁用。
 
+从 [1.0.1](https://github.com/AI-Hobbyist/WinJACKNexus/blob/main/Docs/CHANGELOG-1.0.1.md) 起，Pre 在输入增益和 FX 之后取信号。Post 还会跟随 MAIN 页的分控电平、声道静音和独奏，以及通道总推子和整体静音、独奏。普通通道的 MAIN Pan 不改变 AUX Post。关闭 MIX 只会停止送往 Master，AUX Post 仍可输出。
+
 ## 分组混音（Sub Mix）
 
 - 输入和 AUX 可以发送到 Sub Mix；Sub Mix 只接受推子后发送。
